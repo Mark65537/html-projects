@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Просмотр файлов проекта</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f4f7f9;
+            color: #333;
+            margin: 0;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+        }
+        .container {
+            width: 100%;
+            max-width: 800px;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+        }
+        h1 {
+            font-size: 24px;
+            margin-bottom: 20px;
+            color: #2c3e50;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        ul {
+            list-style: none;
+            padding: 0;
+        }
+        li {
+            margin: 8px 0;
+            padding: 10px 15px;
+            background: #f8f9fa;
+            border-radius: 6px;
+            transition: transform 0.2s, background 0.2s;
+            display: flex;
+            align-items: center;
+        }
+        li:hover {
+            background: #e9ecef;
+            transform: translateX(5px);
+        }
+        a {
+            text-decoration: none;
+            color: #007bff;
+            font-weight: 500;
+            flex-grow: 1;
+        }
+        .icon {
+            margin-right: 12px;
+            font-size: 1.2em;
+        }
+        .folder { color: #f39c12; }
+        .file { color: #7f8c8d; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>HTML Проекты</h1>
+    <ul id="file-list">
+        <li><span class="icon file">📄</span><a href="Древовидное меню, пункты которого объединяются линиями.html">Древовидное меню, пункты которого объединяются линиями.html</a></li>
+        <li><span class="icon file">📄</span><a href="Мой Древовидное меню, пункты которого объединяются линиями.html">Мой Древовидное меню...</a></li>
+        <li><span class="icon file">📄</span><a href="расскрывающийся список типа дерева.html">расскрывающийся список типа дерева.html</a></li>
+    </ul>
+</div>
+
+</body>
+</html>
